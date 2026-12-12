@@ -1,24 +1,23 @@
 public class Product {
-    private String _name;
-    private String _manufacturer;
-    private String _manufacturingDate;
-    private String _manufacturingCountry;
-    private double _price;
-    private boolean _isReserved;
+    private String name;
+    private String manufacturingDate;
+    private String manufacturer;
+    private String manufacturingCountry;
+    private double price;
+    private boolean isReserved;
 
     public Product(String name, String manufacturingDate, String manufacturer, String manufacturingCountry, double price, boolean isReserved) {
-        _name = name;
-        _manufacturer = manufacturer;
-        _manufacturingDate = manufacturingDate;
-        _manufacturingCountry = manufacturingCountry;
-        _price = price;
-        _isReserved = isReserved;
+        this.name = name;
+        this.manufacturer = manufacturer;
+        this.manufacturingDate = manufacturingDate;
+        this.manufacturingCountry = manufacturingCountry;
+        this.price = price;
+        this.isReserved = isReserved;
     }
 
     public void printInfo() {
-        System.out.println(_name + " info:");
-        System.out.println("Made in " + _manufacturingDate + " by " + _manufacturer + " in " + _manufacturingDate);
-        System.out.println("Priced at " + _price + ", currently " + (_isReserved ? "" : "un") + "reserved");
-
+        System.out.println(name + " info:");
+        System.out.println("Made in " + manufacturingCountry + " by " + manufacturer + " on " + manufacturingDate);
+        System.out.println("Priced at " + price + ", currently " + (isReserved ? "reserved" : "unreserved"));
     }
 }

@@ -1,0 +1,3 @@
+public enum Color {
+    RED, GREEN, BLUE, CYAN, YELLOW, MAGENTA, WHITE, BLACK
+}

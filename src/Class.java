@@ -1,0 +1,3 @@
+public enum Class {
+    HISTORY, PHILOSOPHY, ENGLISH, PE, REAL_ANALYSIS
+}

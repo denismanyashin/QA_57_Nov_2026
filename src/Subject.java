@@ -1,3 +1,3 @@
-public enum Class {
+public enum Subject {
     HISTORY, PHILOSOPHY, ENGLISH, PE, REAL_ANALYSIS
 }
